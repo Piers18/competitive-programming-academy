@@ -1,0 +1,10 @@
+/* App.css - Main application styles */
+.App {
+  text-align: center;
+}
+
+.main-content {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 20px;
+}

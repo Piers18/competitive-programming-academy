@@ -1,0 +1,23 @@
+{
+  "name": "competitive-programming-academy",
+  "version": "1.0.0",
+  "description": "A platform to help students increase their Codeforces ratings",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\"",
+    "start": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "server": "cd backend && npm start"
+  },
+  "keywords": [
+    "competitive-programming",
+    "codeforces",
+    "algorithms",
+    "education"
+  ],
+  "author": "CP Academy Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
